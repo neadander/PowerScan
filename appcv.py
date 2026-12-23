@@ -357,7 +357,7 @@ def explain_event(ev: pd.DataFrame) -> tuple[list[str], list[str]]:
 # UI
 # ---------------------------------------------------------------------------
 
-st.title("⚡PowerScan 📊")
+st.title("PowerScan")
 st.caption(
     "Port Streamlit dari pipeline Isolation Forest per rumah di notebook PowerScan. "
     "Model: Isolation Forest (150 trees, contamination 0.10) dengan 8 fitur rolling 24 jam."
